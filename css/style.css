@@ -1,9 +1,29 @@
+@font-face {
+  font-family: "Inter";
+  src:
+    url("../fonts/Inter/Inter-SemiBold.woff") format("woff2"),
+    url("../fonts/Inter/Inter-SemiBold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src:
+    url("../fonts/Inter/Inter-Regular.woff2") format("woff2"),
+    url("../fonts/Inter/Inter-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 * {
-	box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 .body {
-	background: #020617;
+  background: #020617;
 }
 
 h1.visually-hidden {
@@ -11,19 +31,98 @@ h1.visually-hidden {
   width: 1px;
   height: 1px;
   margin: -1px;
-  border: 0;
   padding: 0;
+  border: 0;
   white-space: nowrap;
   clip-path: inset(100%);
   clip: rect(0 0 0 0);
   overflow: hidden;
 }
 
+body {
+  background: #020617;
+}
+
+main {
+  padding: 86px 10px;
+}
+
 .page-wraper {
-	width: 100%;
-	max-width: 393px;
-	border: 8px solid #0f172a;
-	border-radius: 30px;
-	box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
-	background: rgba(15, 23, 42, 0.4);
+  position: relative;
+  width: 100%;
+  max-width: 393px;
+  height: 852px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: rgba(15, 23, 42, 0.4);
+  border: 8px solid #0f172a;
+  border-radius: 30px;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+header {
+  width: 100%;
+  height: 308px;
+  background: url("../img/background.png") center/cover no-repeat;
+  border-radius: 30px 30px 0 0;
+  overflow: hidden;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -86px;
+}
+.hero-img {
+  width: 156px;
+  height: 156px;
+  margin: 0 auto 58px;
+  border: 8px solid #0f172a;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.hero-name {
+  margin: 0 0 28px 0;
+  font-family: "Inter", "Arial", sans-serif;
+  font-weight: 600;
+  font-size: 36px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.hero-description {
+  max-width: 300px;
+  margin-bottom: 40px;
+  font-family: "Inter", "Arial", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  text-align: center;
+  color: rgba(128, 168, 255, 0.7);
+}
+
+.socials {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  flex-wrap: wrap;
+  row-gap: 33px;
+  column-gap: 10px;
+  padding: 0 15px;
+}
+
+.socials-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-basis: calc(50% - 5px);
+  height: 55px;
+  border: 1px solid rgba(128, 168, 255, 0.7);
+  border-radius: 5px;
+}
+
+.socials-link:last-child {
+  flex-basis: 100%;
 }
